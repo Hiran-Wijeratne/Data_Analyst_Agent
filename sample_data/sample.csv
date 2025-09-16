@@ -1,0 +1,21 @@
+id,name,age,salary,department,performance_score,years_experience,education
+1,Alice Johnson,28,75000,Engineering,8.5,5,Bachelor
+2,Bob Smith,35,95000,Engineering,9.2,12,Master
+3,Carol Davis,42,110000,Management,8.8,18,Master
+4,David Wilson,31,68000,Sales,7.5,8,Bachelor
+5,Eva Brown,26,52000,Marketing,6.8,3,Bachelor
+6,Frank Miller,39,88000,Engineering,8.9,15,Bachelor
+7,Grace Lee,33,72000,Sales,8.1,9,Master
+8,Henry Taylor,29,58000,Marketing,7.2,6,Bachelor
+9,Ivy Chen,37,92000,Management,9.0,14,Master
+10,Jack Robinson,45,125000,Management,9.5,22,Master
+11,Karen White,30,63000,Sales,7.8,7,Bachelor
+12,Liam Garcia,27,48000,Marketing,6.5,2,Bachelor
+13,Mia Rodriguez,34,85000,Engineering,8.7,11,Bachelor
+14,Noah Martinez,41,102000,Management,8.6,17,Master
+15,Olivia Anderson,25,45000,Marketing,6.9,1,Bachelor
+16,Paul Thompson,36,78000,Sales,8.3,10,Bachelor
+17,Quinn Harris,32,71000,Engineering,8.0,8,Master
+18,Rachel Clark,38,89000,Management,8.4,13,Master
+19,Sam Lewis,43,98000,Engineering,9.1,19,Master
+20,Tina Walker,24,41000,Marketing,6.2,1,Bachelor
